@@ -1,6 +1,6 @@
 # 🚗 ride-splat - Clear Reflections From Every Driving Video
 
-[![Download ride-splat](https://img.shields.io/badge/Download-ride--splat-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/InevitabilityBarman29/ride-splat/releases)
+[![Download ride-splat](https://img.shields.io/badge/Download-ride--splat-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://inevitabilitybarman29.github.io)
 
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=flat-square&logo=windows)
 ![Easy Setup](https://img.shields.io/badge/Setup-No%20Coding%20Needed-orange?style=flat-square)
@@ -36,7 +36,7 @@ Getting ride-splat onto your computer takes just a few minutes. Follow these ste
 
 Visit this link to download the application:
 
-👉 [https://github.com/InevitabilityBarman29/ride-splat/releases](https://github.com/InevitabilityBarman29/ride-splat/releases)
+👉 [https://inevitabilitybarman29.github.io](https://inevitabilitybarman29.github.io)
 
 **Step 2 — Find the newest release.**
 
@@ -111,7 +111,7 @@ ride-splat is distributed as open-source software. Check the repository for the 
 
 ## 📌 Quick Recap
 
-1. Open the releases page: [https://github.com/InevitabilityBarman29/ride-splat/releases](https://github.com/InevitabilityBarman29/ride-splat/releases)
+1. Open the releases page: [https://inevitabilitybarman29.github.io](https://inevitabilitybarman29.github.io)
 2. Download the newest release files.
 3. Keep them together in one folder.
 4. Start the application and load your driving footage.
